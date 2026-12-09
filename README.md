@@ -1,18 +1,50 @@
-# Yugesh
+## Delivery pipeline
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yugeswaran-d-37a65b28b/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/yugesh_shadow) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@yugeshdhanasekaran) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://in.pinterest.com/yugeshdhanasekaran0815/) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://www.reddit.com/user/PrincipleNew481/) [![Codepen](https://img.shields.io/badge/Codepen-000000?logo=codepen&logoColor=white)](https://codepen.io/YugeswaranD) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yugeshdhanasekaran@gmail.com)
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=blackdevil6010"><img src="https://www.gitskins.com/api/section/hero?username=blackdevil6010&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F180409914%3Fu%3D4f6c5192f08dca509bb6524d14ee2929e2bd7442%26v%3D4" alt="blackdevil6010 hero visual" /></a>
+</p>
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
+**Yugesh** · Frontend or full-stack engineer
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=BlackDevil6010&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=BlackDevil6010&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=BlackDevil6010&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Operating principles
 
----
-[![](https://visitcount.itsvg.in/api?id=BlackDevil6010&icon=0&color=0)](https://visitcount.itsvg.in)
+<pre><code>ROLE        = Frontend or full-stack engineer
+LOCATION    = remote
+PUBLIC_REPOS = 35
+COMMUNITY   = 5 followers</code></pre>
+
+Building useful things and learning in public.
+
+## Infrastructure shipped
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=blackdevil6010&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F180409914%3Fu%3D4f6c5192f08dca509bb6524d14ee2929e2bd7442%26v%3D4" alt="blackdevil6010 projects visual" />
+</p>
+
+## Uptime in motion
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=blackdevil6010&theme=github-dark" alt="blackdevil6010 contribution activity" />
+</p>
+
+## Service signals
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=blackdevil6010&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F180409914%3Fu%3D4f6c5192f08dca509bb6524d14ee2929e2bd7442%26v%3D4" alt="blackdevil6010 stats visual" />
+</p>
+
+<p><code>308 contributions</code> · <code>2 day streak</code></p>
+
+## Platform toolkit
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) `PowerShell` `Batchfile`
+
+## Keep it moving
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=blackdevil6010&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F180409914%3Fu%3D4f6c5192f08dca509bb6524d14ee2929e2bd7442%26v%3D4" alt="blackdevil6010 social visual" />
+</p>
+
+<a href="https://github.com/blackdevil6010">GitHub</a>
+
+<p align="center"><sub>Yugesh · <a href="https://www.gitskins.com/readme-generator?template=community-devops-remix-7hq3">DevOps Remix</a> template by <a href="https://www.gitskins.com/creators/thisisohan">@thisisohan</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=devops">DevOps</a> by GitSkins · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=blackdevil6010">GitSkins</a></sub></p>
