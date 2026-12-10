@@ -23,6 +23,4 @@
   <img src="https://www.gitskins.com/api/section/pet-log?username=blackdevil6010&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
-<a href="https://github.com/blackdevil6010">GitHub</a>
 
-<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
